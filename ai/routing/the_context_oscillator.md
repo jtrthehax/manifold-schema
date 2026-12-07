@@ -1562,10 +1562,13 @@ The author discovered this by breathing.
   Zenodo. https://doi.org/10.5281/zenodo.21362260
 
 - Robinson, J. (2026). The Ghost in the Scaffolding.
-  Zenodo. https://doi.org/10.5281/zenodo.21362260
+  Zenodo.
 
 - Robinson, J. (2026). Unified Regulatory Model.
   Zenodo. https://doi.org/10.5281/zenodo.20417459
+
+- Robinson, J. (2026). Manifold Schema Core framework definitions
+  Zenodo. https://doi.org/10.5281/zenodo.21939439
 
 
 ---
